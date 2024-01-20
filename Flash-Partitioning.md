@@ -1,6 +1,6 @@
 ### MTD Partition Recognition and Setup for U-Boot Environment
 
-This section details the automatic recognition and setup process for MTD partitions in the U-Boot environment. This is specifically relevant for devices utilizing squashfs file systems.
+This section details the automatic recognition and setup process for MTD partitions in the U-Boot environment.
 
 #### Automatic Squashfs Partition Detection
 - **Manual Definition Not Required**: There is no need to manually define MTD partitions. The system is configured to automatically detect the squashfs partition.
