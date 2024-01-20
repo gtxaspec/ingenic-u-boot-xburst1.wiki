@@ -1,4 +1,4 @@
-If an invalid PHY is detected, as on some SoC + board combinations, we should detect this and not initialize the network.
+If an invalid PHY, either via registers OR PHY speed, is detected, as on some SoC + board combinations, we should detect this and not initialize the network.
 
 Invalid:
 ```
