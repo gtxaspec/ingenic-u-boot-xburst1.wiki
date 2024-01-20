@@ -1,5 +1,3 @@
-## GPIOS
-
 ### GPIO Specific Variables:
 - `gpio_default`: GPIOs configured during device boot.
 - `gpio_default_ircut`: GPIOs set at device boot for IRCUT saftey.  De-energizes common IRCUT GPIOs to prevent damage to IRCUT coils.
