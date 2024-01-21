@@ -52,3 +52,34 @@ Jz4775-9161
 ref https://github.com/gtxaspec/u-boot-ingenic/commit/3ad39e7d6276849908aa460391d0d0e36e9fd3eb
 
 ---
+
+## DHCP Configuration for Network Boot
+
+This section explains how to configure and use DHCP for network booting in environments where the wired Ethernet adapter is utilized. Before proceeding, ensure that your wired Ethernet adapter has been correctly initialized.
+
+#### Using DHCP Command
+
+The DHCP command facilitates the automatic acquisition of an IP address and boot parameters from a DHCP server. This is particularly useful for network boot scenarios.
+
+**Syntax:**
+```
+dhcp [loadAddress] [[hostIPaddr:]bootfilename]
+```
+
+- `loadAddress`: The memory address where the boot file will be loaded.
+- `hostIPaddr`: Optional. The IP address of the DHCP server. If omitted, the DHCP server discovery is performed.
+- `bootfilename`: The name of the boot file to be loaded.
+
+**Example:**
+```
+dhcp 0x80600000 192.168.1.1:test.bin
+```
+In this example, `dhcp` requests the file `test.bin` from the DHCP server at `192.168.1.1` to be loaded into memory at address `0x80600000`.
+
+#### Steps to Use DHCP:
+1. **Initialize Ethernet Adapter**: Before issuing the DHCP command, ensure your device's Ethernet adapter is initialized and operational.
+2. **Issue DHCP Command**: Use the `dhcp` command with the desired parameters to initiate the DHCP request and load the specified boot file.
+   
+#### Note:
+- Ensure that the DHCP server is configured to serve the file specified in the command.
+- The success of this operation depends on proper network configuration and the availability of a DHCP server configured to assign IP addresses and serve boot files.
