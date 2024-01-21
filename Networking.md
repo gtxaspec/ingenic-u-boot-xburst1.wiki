@@ -1,4 +1,4 @@
-#### USB Ethernet
+## USB Ethernet
 
 ### Setting Up Your ASIX-Based Ethernet Adapter
 
