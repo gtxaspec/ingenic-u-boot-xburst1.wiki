@@ -25,6 +25,7 @@ To configure your ASIX-based Ethernet adapter for network operations in U-Boot, 
        ```
        setenv serverip 192.168.1.1
        ```
+   - You may also use the `dhcp` command as an alternative to manual address configuration.  See the [DHCP](https://github.com/gtxaspec/u-boot-ingenic/wiki/Networking#dhcp-configuration-for-network-boot) section of the wiki for further information.
 
 #### 3. Test the Network Connection:
    - Use the `ping` command to verify connectivity to the gateway:
