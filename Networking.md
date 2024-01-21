@@ -39,6 +39,26 @@ If you encounter any issues during setup, ensure that all connections are secure
 
 ---
 
+## Wired Ethernet
+
+Wired Ethernet support is available on devices equipped with a wired PHY (Physical Layer) and a transceiver to facilitate Ethernet connectivity. Upon installation, a random MAC (Media Access Control) address is generated and assigned to the `ethaddr` environment variable. This variable can be modified if necessary.
+
+To change the MAC address, use the following U-Boot command:
+
+```plaintext
+setenv ethaddr <NewMACAddress>
+```
+
+Replace `<NewMACAddress>` with your desired MAC address value. After setting the new MAC address, ensure to save the changes to the environment variables by executing:
+
+```plaintext
+saveenv
+```
+
+This action commits the new `ethaddr` value to persistent storage, ensuring it is retained across system reboots.
+
+---
+
 ## PHY Detection
 
 If an invalid PHY, either via registers OR PHY speed, is detected, as on some SoC + board combinations, we should detect this and not initialize the network.
@@ -84,23 +104,3 @@ In this example, `dhcp` requests the file `test.bin` from the DHCP server at `19
 #### Note:
 - Ensure that the DHCP server is configured to serve the file specified in the command.
 - The success of this operation depends on proper network configuration and the availability of a DHCP server configured to assign IP addresses and serve boot files.
-
----
-
-## Wired Ethernet
-
-Wired Ethernet support is available on devices equipped with a wired PHY (Physical Layer) and a transceiver to facilitate Ethernet connectivity. Upon installation, a random MAC (Media Access Control) address is generated and assigned to the `ethaddr` environment variable. This variable can be modified if necessary.
-
-To change the MAC address, use the following U-Boot command:
-
-```plaintext
-setenv ethaddr <NewMACAddress>
-```
-
-Replace `<NewMACAddress>` with your desired MAC address value. After setting the new MAC address, ensure to save the changes to the environment variables by executing:
-
-```plaintext
-saveenv
-```
-
-This action commits the new `ethaddr` value to persistent storage, ensuring it is retained across system reboots.
