@@ -85,7 +85,7 @@ In this example, `dhcp` requests the file `test.bin` from the DHCP server at `19
 - Ensure that the DHCP server is configured to serve the file specified in the command.
 - The success of this operation depends on proper network configuration and the availability of a DHCP server configured to assign IP addresses and serve boot files.
 
---
+---
 
 ## Wired Ethernet
 
