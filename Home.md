@@ -1,6 +1,6 @@
 Welcome to the u-boot-ingenic wiki!
 
-### Usage Instructions:
+### Usage Instructions
 
 - **USB Ethernet Activation**: Initiate with the command `usb start`.
 - **Booting Kernel from SD Card**: Utilize the command `sdstart`.
