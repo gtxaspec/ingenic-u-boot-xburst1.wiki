@@ -2,6 +2,7 @@
 - `gpio_default`: GPIOs configured during device boot.
 - `gpio_default_ircut`: GPIOs set at device boot for IRCUT saftey.  De-energizes common IRCUT GPIOs to prevent damage to IRCUT coils.
 - `gpio_default_net`: GPIOs configured at boot only if the device lacks a physical ethernet connection.
+- `gpio_user`: General set defined by the user
 
 - **GPIO Configuration Format:**
   - **GPIO Number**: This is a numerical identifier for the specific GPIO.
