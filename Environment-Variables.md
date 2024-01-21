@@ -1,4 +1,4 @@
-## Sample Default Environment Settings:
+## Default Environment Settings
 
 ```
 OpenIPC # printenv
