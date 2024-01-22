@@ -107,7 +107,7 @@ In this example, `dhcp` requests the file `test.bin` from the DHCP server at `19
 
 ---
 
-### Disabling Wired Ethernet
+## Disabling Wired Ethernet
 
 If your device does not feature onboard wired ethernet, or if you wish to speed up the boot process, you may find it beneficial to disable wired ethernet detection and intialization during boot.
 
