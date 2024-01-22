@@ -24,3 +24,14 @@ serverip=192.168.1.254
 soc=t31
 totalmem=128M
 ```
+---
+
+## Saving Environment Variables
+
+After setting or changing any environment variables, do not forget to save your changes to ensure they persist across reboots. Use the `saveenv` command to save the U-Boot environment variables to non-volatile storage:
+
+```plaintext
+saveenv
+```
+
+This step is crucial for maintaining your desired boot configuration between device restarts.
