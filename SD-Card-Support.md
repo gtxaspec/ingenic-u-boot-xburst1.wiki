@@ -22,14 +22,4 @@ Conversely, to **re-enable** SD card operations, use:
 setenv sd_disable false
 ```
 
-### Saving Environment Variables
-
-After setting the `sd_disable` environment variable, do not forget to save your changes to ensure they persist across reboots. Use the `saveenv` command to save the U-Boot environment variables to non-volatile storage:
-
-```plaintext
-saveenv
-```
-
-This step is crucial for maintaining your desired boot configuration between device restarts.
-
-Setting `sd_disable` to `false` prevents U-Boot from executing SD card related operations, potentially reducing the overall boot time for devices without SD card support or where such support is unnecessary.
+Make sure you save your changes to the environment.  See: [Saving Environment Variables](https://github.com/gtxaspec/u-boot-ingenic/wiki/Environment-Variables#saving-environment-variables)
