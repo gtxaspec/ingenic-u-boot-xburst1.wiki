@@ -41,7 +41,7 @@ If you encounter any issues during setup, ensure that all connections are secure
 
 ## Wired Ethernet
 
-Wired Ethernet support is available on devices equipped with a wired PHY (Physical Layer) and a transceiver to facilitate Ethernet connectivity. Upon installation, a random MAC (Media Access Control) address is generated and assigned to the `ethaddr` environment variable. This variable can be modified if necessary.
+Wired Ethernet support is available on devices equipped with a wired PHY and a transceiver to facilitate Ethernet connectivity. Upon installation, a random MAC address is generated and assigned to the `ethaddr` environment variable. This variable can be modified if necessary.
 
 To change the MAC address, use the following U-Boot command:
 
