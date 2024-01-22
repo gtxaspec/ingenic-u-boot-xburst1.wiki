@@ -104,3 +104,33 @@ In this example, `dhcp` requests the file `test.bin` from the DHCP server at `19
 #### Note:
 - Ensure that the DHCP server is configured to serve the file specified in the command.
 - The success of this operation depends on proper network configuration and the availability of a DHCP server configured to assign IP addresses and serve boot files.
+
+---
+
+### Disabling Wired Ethernet
+
+If your device does not feature onboard wired ethernet, or if you wish to speed up the boot process, you may find it beneficial to disable wired ethernet detection and intialization during boot.
+
+To **disable** wired ethernet support, execute the following command in U-Boot:
+
+```plaintext
+setenv eth_disable true
+```
+
+Conversely, to **re-enable** wired ethernet support, use:
+
+```plaintext
+setenv eth_disable false
+```
+
+### Saving Environment Variables
+
+After setting the `eth_disable` environment variable, do not forget to save your changes to ensure they persist across reboots. Use the `saveenv` command to save the U-Boot environment variables to non-volatile storage:
+
+```plaintext
+saveenv
+```
+
+This step is crucial for maintaining your desired boot configuration between device restarts.
+
+Setting `eth_disable` to `true` prevents U-Boot from executing wired ethernet related operations, potentially reducing the overall boot time for devices without wired ethernet support or where such support is unnecessary.
