@@ -4,11 +4,16 @@ If an invalid PHY, either via registers OR PHY speed, is detected, as on some So
 
 Invalid:
 ```
-Net:   ====>phy 0:0x0-0x0 found
-SPEED:0, DUPLEX:0
-Jz4775-9161
+ETH:   Searching for valid PHY
+ETH:   Found PHY 0:0x0-0x0
+ETH:   SPEED:0, DUPLEX:0
 ```
-
+Valid:
+```
+ETH:   Searching for valid PHY
+ETH:   Found PHY 0:0x0-0x128
+ETH:   SPEED:2, DUPLEX:2
+```
 ref https://github.com/gtxaspec/u-boot-ingenic/commit/3ad39e7d6276849908aa460391d0d0e36e9fd3eb
 
 ---
