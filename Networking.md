@@ -123,14 +123,4 @@ Conversely, to **re-enable** wired ethernet support, use:
 setenv eth_disable false
 ```
 
-### Saving Environment Variables
-
-After setting the `eth_disable` environment variable, do not forget to save your changes to ensure they persist across reboots. Use the `saveenv` command to save the U-Boot environment variables to non-volatile storage:
-
-```plaintext
-saveenv
-```
-
-This step is crucial for maintaining your desired boot configuration between device restarts.
-
-Setting `eth_disable` to `true` prevents U-Boot from executing wired ethernet related operations, potentially reducing the overall boot time for devices without wired ethernet support or where such support is unnecessary.
+Make sure you save your changes to the environment.  See: [Saving Environment Variables](https://github.com/gtxaspec/u-boot-ingenic/wiki/Environment-Variables#saving-environment-variables)
