@@ -1,8 +1,8 @@
 ## USB Ethernet
 
-### Setting Up Your ASIX-Based Ethernet Adapter
+### Initializing ASIX-Based Ethernet Adapters
 
-To configure your ASIX-based Ethernet adapter for network operations in U-Boot, follow these steps:
+To configure an ASIX-based Ethernet adapter for network operations in U-Boot, follow these steps:
 
 #### 1. Initialize the Ethernet Adapter:
    - Connect the Ethernet adapter to your device.
