@@ -45,6 +45,10 @@ Here are the device codes and their corresponding configurations:
   - `t21n` = "isvp_t21_sfcnor"
   - `t21n_msc0` = "isvp_t21_msc0"
 
+- **T23 Series**:
+  - `t23n` = "isvp_t23n_sfcnor"
+  - `t23n_msc0` = "isvp_t23n_msc0"
+
 - **T30 Series**:
   - `t30n` = "isvp_t30_sfcnor"
   - `t30l` = "isvp_t30_sfcnor_lite"
