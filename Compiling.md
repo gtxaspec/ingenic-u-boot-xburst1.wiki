@@ -26,7 +26,7 @@ cd u-boot-ingenic
   ./build.sh t31x
   ```
 
-- **Build Logging**: By default, build logs are stored in `building-tXX.log`. To redirect these logs to the console instead, use the following command:
+**Build Logging**: By default, build logs are stored in `building-tXX.log`. To redirect these logs to the console instead, use the following command:
 
   ```
   ./build.sh t31x debug
