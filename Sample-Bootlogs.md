@@ -72,14 +72,14 @@ GPIO:  gpio_user: No GPIO env settings provided
 GPIO:  gpio_motor_v: No GPIO env settings provided
 GPIO:  gpio_motor_h: No GPIO env settings provided
 MMC:   SD card disabled
-Press Ctrl-c to abort autoboot... 1 1
+KEY:   ###### Press Ctrl-C now to interrupt boot... loading in 1s ######
 SF:    Vendor: 20
 SF:    Detected XM25QH64C
 SF:    probe command completed in 4 ms
 SQ:    SquashFS found at 0x220000
 SF:    1900544 bytes @ 0x50000 Read: OK
 SF:    read command completed in 612 ms
-## Booting kernel from Legacy Image at 80600000 ...
+###### Booting kernel from Legacy Image at 0x80600000 ######
 ```
 
 ## WiFi + MMC
@@ -165,12 +165,12 @@ GPIO:  53 set to input
 GPIO:  57 set to input
 GPIO:  51 set to input
 MMC:   SD card disabled
-Press Ctrl-c to abort autoboot... 1 1
+KEY:   ###### Press Ctrl-C now to interrupt boot... loading in 1s ######
 SF:    Vendor: 1c
 SF:    Detected EN25QH128A
 SF:    probe command completed in 4 ms
 SQ:    SquashFS found at 0x220000
 SF:    1900544 bytes @ 0x50000 Read: OK
 SF:    read command completed in 612 ms
-## Booting kernel from Legacy Image at 80600000 ...
+###### Booting kernel from Legacy Image at 0x80600000 ######
 ```
