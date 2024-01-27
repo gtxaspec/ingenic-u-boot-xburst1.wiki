@@ -5,7 +5,7 @@
 - `gpio_user`: General set defined by the user
 - `gpio_mmc_power`: If `sd_disable` is set to `false`, these GPIOs are configured during boot to enable operations with the SD card.
 
-- **GPIO Configuration Format:**
+### GPIO Configuration Format
   - **GPIO Number**: This is a numerical identifier for the specific GPIO.
   - **Operation Mode**: This is indicated by appending a letter to the GPIO number.
     - `I` (uppercase 'i'): Configures the GPIO as an Input.
