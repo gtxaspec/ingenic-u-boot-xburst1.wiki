@@ -3,6 +3,7 @@
 - `gpio_default_ircut`: GPIOs set at device boot for IRCUT saftey.  De-energizes common IRCUT GPIOs to prevent damage to IRCUT coils.
 - `gpio_default_net`: GPIOs configured at boot only if the device lacks a physical ethernet connection.
 - `gpio_user`: General set defined by the user
+- `gpio_mmc_power`: If `sd_disable` is set to `false`, these GPIOs are configured during boot to enable operations with the SD card.
 
 - **GPIO Configuration Format:**
   - **GPIO Number**: This is a numerical identifier for the specific GPIO.
