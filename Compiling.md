@@ -76,5 +76,5 @@ Here are the device codes and their corresponding configurations:
 
 #### Notes
 
-- Ensure you have the required build tools and dependencies installed before running the build script.  The `gcc-mipsel-linux-gnu` package is used for compilation on debian based distributions.
+- Ensure you have the required build tools and dependencies installed before running the build script.  The following: `build-essential gcc-12 gcc-12-mipsel-linux-gnu lzop u-boot-tools` packages are recommended for compilation on debian based distributions.
 - For specific build options or additional configurations, refer to the documentation within the repository or the build script itself.
