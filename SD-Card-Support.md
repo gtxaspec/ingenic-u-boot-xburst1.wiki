@@ -23,7 +23,7 @@ If your device does not feature an SD card slot, or if you wish to speed up the 
 To **disable** SD card operations, execute the following command in U-Boot:
 
 ```plaintext
-setenv sd_disable true
+setenv disable_sd true
 ```
 
 Upon disabling, you will see a message **"SD card disabled"** indicating that SD card operations will be skipped during boot.
@@ -31,9 +31,9 @@ Upon disabling, you will see a message **"SD card disabled"** indicating that SD
 Conversely, to **re-enable** SD card operations, use:
 
 ```plaintext
-setenv sd_disable false
+setenv disable_sd false
 ```
 
 ### Reminder on Environment Changes
 
-After making changes to the environment variables, such as `sd_disable` or `gpio_mmc_power`, remember to save your changes. For instructions on how to save U-Boot environment variables, refer to [Saving Environment Variables](https://github.com/gtxaspec/u-boot-ingenic/wiki/Environment-Variables#saving-environment-variables).
+After making changes to the environment variables, such as `disable_sd` or `gpio_mmc_power`, remember to save your changes. For instructions on how to save U-Boot environment variables, refer to [Saving Environment Variables](https://github.com/gtxaspec/u-boot-ingenic/wiki/Environment-Variables#saving-environment-variables).
