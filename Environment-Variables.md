@@ -45,3 +45,19 @@ saveenv
 ```
 
 This step is crucial for maintaining your desired boot configuration between device restarts.
+
+---
+
+## Environment Variable Import from SD Card and Automatic Boot Script Processing
+
+You can import environment variables from an SD card by placing a file named `uEnv.txt` at the root of the SD card. The `uEnv.txt` file should contain variables and their values in the following format:
+
+```
+variable=value
+```
+
+Additionally, U-Boot can automatically process a boot script named `boot.scr` if it exists on the SD card. This allows you to define custom boot commands and actions in a script that will be executed during the boot process without manual intervention.
+
+Make sure to insert the SD card with the `uEnv.txt` file and, if needed, a `boot.scr` script to apply custom configurations during boot.  
+
+U-Boot automatically process these files during boot.
