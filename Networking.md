@@ -99,13 +99,13 @@ If your device does not feature onboard wired ethernet, or if you wish to speed 
 To **disable** wired ethernet support, execute the following command in U-Boot:
 
 ```plaintext
-setenv eth_disable true
+setenv disable_eth true
 ```
 
 Conversely, to **re-enable** wired ethernet support, use:
 
 ```plaintext
-setenv eth_disable false
+setenv disable_eth false
 ```
 
 Make sure you save your changes to the environment.  See: [Saving Environment Variables](https://github.com/gtxaspec/u-boot-ingenic/wiki/Environment-Variables#saving-environment-variables)
