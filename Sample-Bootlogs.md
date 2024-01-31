@@ -40,6 +40,7 @@ OpenIPC U-Boot 2013.07-g218031e-dirty (Jan 22 2024 - 06:42:04)
 
 Platform: ISVP (Ingenic XBurst)
 Built profile: T31N
+SOC Name: T31N
 DRAM:  64 MiB
 Top of RAM usable for U-Boot at: 84000000
 Reserving 686k for U-Boot at: 83f54000
