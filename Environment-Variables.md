@@ -4,10 +4,12 @@
 OpenIPC # printenv
 baseaddr=0x80600000
 baudrate=115200
-bootargs=mem=${osmem} rmem=${rmem} console=${serialport},${baudrate}n8 panic=${panic_timeout} root=/dev/mtdblock3 rootfstype=squashfs init=/init mtdparts=jz_sfc:256k(boot),64k(env),${kern_size}(kernel),${rootfs_size}(rootfs),-(rootfs_data)
+bootargs=mem=${osmem} rmem=${rmem} console=${serialport},${baudrate}n8 panic=${panic_timeout} root=/dev/mtdblock3 rootfstype=squashfs init=/init mtdparts=jz_sfc:256k(boot),64k(env),${kern_size}(kernel),${rootfs_size}(rootfs),-(rootfs_data)${update}
 bootcmd=sf probe;sq probe;setenv setargs setenv bootargs ${bootargs};run setargs;sf read ${baseaddr} 0x50000 ${kern_len};bootm ${baseaddr};
 bootdelay=1
-eth_disable=false
+disable_eth=false
+disable_sd=true
+enable_updates=false
 ethact=Jz4775-9161
 ethaddr=26:79:53:9c:0e:82
 gatewayip=192.168.1.1
@@ -23,8 +25,6 @@ osmem=40M
 panic_timeout=10
 restore=n
 rmem=24M@0x2800000
-sd_disable=true
-sd_present=false
 sensor=gc2083
 serialport=ttyS1
 serverip=192.168.1.254
