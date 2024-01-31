@@ -20,6 +20,7 @@ cd u-boot-ingenic
 ```
 
 - **Select Variant**: Use the on screen menus to select the desired version to compile
+![image](https://github.com/gtxaspec/u-boot-ingenic/assets/12115272/057a7705-3559-4b30-a939-0a3493025e30)
 - **Output Directory**: Your compiled u-boot will be stored in the `uboot_build` directory
   
 
