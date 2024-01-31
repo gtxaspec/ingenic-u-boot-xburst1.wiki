@@ -1,0 +1,1 @@
+Pre-compiled binaries based on the latest master version are available from the [Releases](https://github.com/gtxaspec/u-boot-ingenic/releases/tag/latest) page.
