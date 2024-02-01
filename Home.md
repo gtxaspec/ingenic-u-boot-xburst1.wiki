@@ -14,7 +14,8 @@ Welcome to the u-boot-ingenic wiki!
 - **TFTP Server**: Built-in TFTP server to facilitate loading and recovery.
 - **USB Networking Support**: Integrated support for ASIX USB adapters, facilitating network connectivity.
 - **USB Storage**: Enables the use of USB storage devices.
-### Usage Instructions
+
+## Usage Instructions
 
 - **USB Ethernet Activation**: Initiate with the command `usb start`.
 - **Booting Kernel from SD Card**: Utilize the command `sdstart`.
