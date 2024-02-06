@@ -4,6 +4,7 @@
 - `gpio_ircut`: GPIOs set at device boot for IRCUT safety. De-energizes common IRCUT GPIOs to prevent damage to IRCUT coils.
 - `gpio_user`: General set defined by the user.
 - `gpio_mmc_power`: If `sd_disable` is set to `false`, these GPIOs are configured during boot to enable operations with the SD card.
+- `gpio_button`: GPIO used for configuring a physical reset button.
 
 ### GPIO Configuration Format
 - **GPIO Number**: Numerical identifier for the specific GPIO.
