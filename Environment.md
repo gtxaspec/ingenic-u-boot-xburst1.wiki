@@ -76,3 +76,21 @@ This boot script can contain a series of U-Boot commands to be executed sequenti
 To use this feature, prepare your boot commands in a script, convert it to the `boot.scr` format using `mkimage`, and place the resulting file on the SD card. Upon booting, U-Boot will automatically detect and execute the commands in `boot.scr`.
 
 Inserting an SD card with properly configured `uEnv.txt` and/or `boot.scr` files allows U-Boot to adapt its behavior according to these custom settings during the boot process.
+
+---
+
+## Factory Reset
+
+For scenarios requiring a configuration reset during boot, such as reverting to default settings or troubleshooting, U-Boot can be configured to respond to a physical button press.
+
+To enable configuration reset via a physical button:
+- Define a GPIO variable named `gpio_button` in your U-Boot environment, assigning it the GPIO number corresponding to the physical button on your device, for example: `gpio_button=14`.
+
+**Reset Procedure:**
+1. Ensure the device is powered off.
+2. Press and hold the designated reset button.
+3. While holding the button, power on the device.
+4. Continue to hold the button for a few seconds after power is applied.
+5. Release the button.
+
+This action triggers U-Boot to clear all configuration variables stored in the environment, reverting them to their default settings. Additionally, it will format the overlay JFFS2 partition, effectively resetting the device to a clean state. This process provides a straightforward method for system recovery and initial setup scenarios.
