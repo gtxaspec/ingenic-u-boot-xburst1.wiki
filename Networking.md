@@ -43,6 +43,8 @@ If you encounter any issues during setup, ensure that all connections are secure
 
 Wired Ethernet support is available on devices equipped with a wired PHY and a transceiver to facilitate Ethernet connectivity. 
 
+---
+
 ## Networking MAC Addressing
 
 Upon installation, a MAC address is generated and assigned to the `ethaddr` and `wlanmac` environment variables based on the SoC serial number.  If no serial is detected, random MAC addresses are generated. These variable can be modified if necessary.
