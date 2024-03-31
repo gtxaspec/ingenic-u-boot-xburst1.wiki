@@ -41,9 +41,13 @@ If you encounter any issues during setup, ensure that all connections are secure
 
 ## Wired Ethernet
 
-Wired Ethernet support is available on devices equipped with a wired PHY and a transceiver to facilitate Ethernet connectivity. Upon installation, a random MAC address is generated and assigned to the `ethaddr` environment variable. This variable can be modified if necessary.
+Wired Ethernet support is available on devices equipped with a wired PHY and a transceiver to facilitate Ethernet connectivity. 
 
-To change the MAC address, use the following U-Boot command:
+## Networking MAC Addressing
+
+Upon installation, a MAC address is generated and assigned to the `ethaddr` and `wlanmac` environment variables based on the SoC serial number.  If no serial is detected, random MAC addresses are generated. These variable can be modified if necessary.
+
+To change the Ethernet MAC address, use the following U-Boot command:
 
 ```plaintext
 setenv ethaddr <NewMACAddress>
@@ -55,7 +59,7 @@ Replace `<NewMACAddress>` with your desired MAC address value. After setting the
 saveenv
 ```
 
-This action commits the new `ethaddr` value to persistent storage, ensuring it is retained across system reboots.
+This action commits the new `ethaddr` or `wlanmac` values to persistent storage, ensuring it is retained across system reboots.
 
 ---
 
