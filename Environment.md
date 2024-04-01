@@ -39,6 +39,7 @@ stderr=serial
 stdin=serial
 stdout=serial
 totalmem=64M
+wlanmac=26:79:53:9c:0e:83
 ```
 ---
 
