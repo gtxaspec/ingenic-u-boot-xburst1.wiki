@@ -1,7 +1,7 @@
 ## Sample Default Environment Settings
 
 ```
-OpenIPC # printenv
+Thingino # printenv
 baseaddr=0x80600000
 baudrate=115200
 bootargs=mem=${osmem} rmem=${rmem} console=${serialport},${baudrate}n8 panic=${panic_timeout} root=/dev/mtdblock3 rootfstype=squashfs init=/init mtdparts=jz_sfc:256k(boot),64k(env),${kern_size}(kernel),${rootfs_size}(rootfs),-(rootfs_data)${update}
