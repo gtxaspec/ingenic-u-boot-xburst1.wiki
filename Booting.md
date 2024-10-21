@@ -6,12 +6,10 @@ This guide provides step-by-step instructions on how to boot your device from an
 
 1. **Locate the kernel, or `uImage` File**: This is your alternative kernel file, which needs to be named specifically according to the SoC (System on Chip) version of your device.
 2. **Naming Convention**: Name your kernel file as follows, replacing "SOC" with your chip's version (e.g., `t31` or `t20`):
-   - `factory_SOC_0P3N1PC_kernel`
-   - `factory_SOC_ZMC6tiIDQN`
+   - `thingino_<soc>_kernel`
 
    Examples:
-   - For T31 chip: `factory_t31_0P3N1PC_kernel`
-   - For T20 chip: `factory_t20_ZMC6tiIDQN_kernel`
+   - For T31 chip: `thingino_t31_kernel`
 
 ### Booting Process
 
